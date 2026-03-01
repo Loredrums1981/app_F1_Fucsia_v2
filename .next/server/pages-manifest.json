@@ -1,0 +1,18 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/profile": "pages/profile.js",
+  "/telemetria": "pages/telemetria.js",
+  "/api/meta/years": "pages/api/meta/years.js",
+  "/api/meta/meetings": "pages/api/meta/meetings.js",
+  "/api/meta/sessions": "pages/api/meta/sessions.js",
+  "/api/meta/drivers": "pages/api/meta/drivers.js",
+  "/api/telemetry/fetch_location": "pages/api/telemetry/fetch_location.js",
+  "/api/telemetry/status": "pages/api/telemetry/status.js",
+  "/api/telemetry/get_location_data": "pages/api/telemetry/get_location_data.js",
+  "/api/telemetry/get_car_data": "pages/api/telemetry/get_car_data.js",
+  "/api/ai-track-engineer": "pages/api/ai-track-engineer.js",
+  "/": "pages/index.js",
+  "/api/telemetry/fetch": "pages/api/telemetry/fetch.js"
+}
